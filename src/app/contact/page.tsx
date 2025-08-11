@@ -28,7 +28,7 @@ export default function ContactPage() {
                                         <div className="bg-primary/10 p-3 rounded-full"><MapPin className="h-6 w-6 text-primary" /></div>
                                         <div>
                                             <h3 className="font-semibold">Our Address</h3>
-                                            <p className="text-muted-foreground">123 Industrial Estate, Coimbatore, Tamil Nadu, India</p>
+                                            <p className="text-muted-foreground">138-C, Lenin Street Senthottam, Vilankurichi<br />Coimbatore - 641035, Tamil Nadu, India</p>
                                         </div>
                                     </div>
                                     <div className="flex items-start gap-4">
@@ -42,7 +42,7 @@ export default function ContactPage() {
                                         <div className="bg-primary/10 p-3 rounded-full"><Phone className="h-6 w-6 text-primary" /></div>
                                         <div>
                                             <h3 className="font-semibold">Call Us</h3>
-                                            <a href="tel:+911234567890" className="text-muted-foreground hover:text-primary">+91 1234 567 890</a>
+                                            <a href="tel:8043890768" className="text-muted-foreground hover:text-primary">8043890768</a>
                                         </div>
                                     </div>
                                 </div>
@@ -50,6 +50,23 @@ export default function ContactPage() {
                             <div>
                                 <ContactForm />
                             </div>
+                        </div>
+                    </div>
+                </section>
+                <section className="py-16 bg-muted">
+                    <div className="container mx-auto px-4">
+                        <h2 className="text-3xl font-bold text-center mb-8">Find Us On The Map</h2>
+                        <div className="aspect-video w-full">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3915.632481350811!2d77.0168923758368!3d11.065840254254823!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba85816b88523a9%3A0x62846a43831b31e1!2sSenthottam%2C%20Vilankurichi%2C%20Coimbatore%2C%20Tamil%20Nadu%20641035%2C%20India!5e0!3m2!1sen!2sus!4v1754904571217!5m2!1sen!2sus"
+                                width="100%"
+                                height="100%"
+                                style={{ border: 0 }}
+                                allowFullScreen={true}
+                                loading="lazy"
+                                referrerPolicy="no-referrer-when-downgrade"
+                                className="rounded-lg shadow-lg"
+                            ></iframe>
                         </div>
                     </div>
                 </section>

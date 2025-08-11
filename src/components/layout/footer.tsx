@@ -40,9 +40,9 @@ export function Footer() {
           <div>
             <h3 className="font-headline font-semibold mb-4">Contact Us</h3>
             <address className="not-italic text-sm text-muted-foreground space-y-2">
-              <p>123 Industrial Estate, Coimbatore, Tamil Nadu, India</p>
+              <p>138-C, Lenin Street Senthottam, Vilankurichi<br />Coimbatore - 641035, Tamil Nadu, India</p>
               <p>Email: <a href="mailto:sales@velaagrinds.com" className="hover:text-primary">sales@velaagrinds.com</a></p>
-              <p>Phone: <a href="tel:+911234567890" className="hover:text-primary">+91 1234 567 890</a></p>
+              <p>Phone: <a href="tel:8043890768" className="hover:text-primary">8043890768</a></p>
             </address>
           </div>
         </div>
