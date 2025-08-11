@@ -8,7 +8,7 @@ export function AboutSection() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
             <Image
-              src="https://placehold.co/500x500.png"
+              src="https://images.unsplash.com/photo-1632923565835-6582b54f2105?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxIb21lJTIwYXBwbGlhbmNlc3xlbnwwfHx8fDE3NTQ5MDM0MzF8MA&ixlib=rb-4.1.0&q=80&w=1080"
               alt="Velaa Grinds Factory"
               width={500}
               height={500}
