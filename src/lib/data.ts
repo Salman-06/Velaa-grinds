@@ -1,14 +1,14 @@
-import type { Product, Testimonial, GalleryImage, BlogPost } from '@/types';
+import type { Product, Testimonial, GalleryImage } from '@/types';
 
 export const products: Product[] = [
   {
     id: 'vela-aqua-pro',
-    name: 'Velaa Aqua Pro Washing Machine',
-    description: 'A fully automatic top-load washing machine with a 7.5kg capacity, 5-star energy rating, and multiple wash programs for all fabric types. Its powerful motor ensures a deep clean while being gentle on your clothes.',
-    imageUrl: 'https://placehold.co/600x600.png',
+    name: 'White Portable Washing Machine',
+    description: 'Washer only White Portable Washing Machine, Capacity: 9 kg',
+    imageUrl: '/mini washing machine.webp',
     badge: 'Best Seller',
     category: 'Washing Machine',
-    price: 15999,
+    price: 4570,
     specifications: [
         { key: 'Capacity', value: '7.5kg' },
         { key: 'Type', value: 'Top Load, Fully Automatic' },
@@ -19,11 +19,11 @@ export const products: Product[] = [
   },
   {
     id: 'grind-master-2l',
-    name: 'GrindMaster 2L Wet Grinder',
-    description: 'Powerful and durable 2-litre tabletop wet grinder with tilting feature for easy batter removal. Perfect for idli, dosa, and vada batter. Made with high-quality stainless steel drum and stone rollers.',
-    imageUrl: 'https://placehold.co/600x600.png',
+    name: 'Table Top Wet Grinder, 2.5 L',
+    description: 'Powerful and durable 2.5-litre tabletop wet grinder with tilting feature for easy batter removal.',
+    imageUrl: '/table top.webp',
     category: 'Wet Grinder',
-    price: 7499,
+    price: 3500,
     specifications: [
         { key: 'Capacity', value: '2 Litres' },
         { key: 'Type', value: 'Table Top, Tilting' },
@@ -34,12 +34,12 @@ export const products: Product[] = [
   },
   {
     id: 'power-wash-10kg',
-    name: 'PowerWash 10kg Washing Machine',
-    description: 'Heavy-duty semi-automatic washing machine with 10kg capacity, designed for large families and tough stains. Features a powerful pulsator and a dedicated dryer.',
-    imageUrl: 'https://placehold.co/600x600.png',
+    name: 'Table Top Wet Grinder, 2 L',
+    description: 'Table Top Wet Grinder, 2 L.',
+    imageUrl: '/domestic table top.webp',
     badge: 'New Arrival',
     category: 'Washing Machine',
-    price: 12499,
+    price: 3500,
     specifications: [
         { key: 'Capacity', value: '10kg' },
         { key: 'Type', value: 'Semi-Automatic' },
@@ -52,9 +52,9 @@ export const products: Product[] = [
     id: 'compact-grind-1-25l',
     name: 'CompactGrind 1.25L Wet Grinder',
     description: 'A compact and stylish wet grinder, perfect for small families. Its 1.25-litre capacity is ideal for daily use without occupying much space.',
-    imageUrl: 'https://placehold.co/600x600.png',
+    imageUrl: '/2-litres-table-top-wet-grinder.webp',
     category: 'Wet Grinder',
-    price: 5999,
+    price: 3250,
     specifications: [
         { key: 'Capacity', value: '1.25 Litres' },
         { key: 'Type', value: 'Table Top' },
@@ -93,47 +93,12 @@ export const testimonials: Testimonial[] = [
 ];
 
 export const galleryImages: GalleryImage[] = [
-  { id: '1', src: 'https://placehold.co/600x400.png', alt: 'Modern kitchen with a wet grinder', aiHint: 'modern kitchen' },
-  { id: '2', src: 'https://placehold.co/600x400.png', alt: 'Utility room with a washing machine', aiHint: 'laundry room' },
-  { id: '3', src: 'https://placehold.co/600x400.png', alt: 'Happy family using Velaa products', aiHint: 'happy family kitchen' },
-  { id: '4', src: 'https://placehold.co/600x400.png', alt: 'Close-up of a wet grinder in action', aiHint: 'grinding batter' },
-  { id: '5', src: 'https://placehold.co/600x400.png', alt: 'Velaa washing machine next to a window', aiHint: 'washing machine natural light' },
-  { id: '6', src: 'https://placehold.co/600x400.png', alt: 'Dosa batter being poured from a wet grinder', aiHint: 'dosa batter' },
-  { id: '7', src: 'https://placehold.co/600x400.png', alt: 'Person loading clothes into a washing machine', aiHint: 'loading laundry' },
-  { id: '8', src: 'https://placehold.co/600x400.png', alt: 'Velaa Grinds product display in a store', aiHint: 'product display store' },
-];
-
-export const blogPosts: BlogPost[] = [
-  {
-    slug: 'choosing-the-right-wet-grinder',
-    title: 'Choosing the Right Wet Grinder: A Comprehensive Guide',
-    excerpt: 'Confused about which wet grinder to buy? This guide covers capacity, motor power, and features to help you make an informed decision.',
-    imageUrl: 'https://placehold.co/400x225.png',
-    author: 'Velaa Experts',
-    date: 'July 15, 2024',
-  },
-  {
-    slug: 'maintaining-your-washing-machine',
-    title: 'Top 5 Tips for Maintaining Your Washing Machine',
-    excerpt: 'Extend the life of your washing machine and keep it running efficiently with these simple maintenance tips from our experts.',
-    imageUrl: 'https://placehold.co/400x225.png',
-    author: 'Velaa Experts',
-    date: 'July 01, 2024',
-  },
-  {
-    slug: 'energy-efficient-appliances',
-    title: 'How Energy-Efficient Appliances Can Save You Money',
-    excerpt: 'Learn how switching to 5-star rated appliances like our Velaa Aqua Pro can significantly reduce your electricity bills.',
-    imageUrl: 'https://placehold.co/400x225.png',
-    author: 'Velaa Experts',
-    date: 'June 20, 2024',
-  },
-   {
-    slug: 'perfect-idli-dosa-batter',
-    title: 'The Secret to Perfect Idli and Dosa Batter',
-    excerpt: 'Unlock the secrets to making soft idlis and crispy dosas every time with your Velaa wet grinder. We share the perfect recipe and tips.',
-    imageUrl: 'https://placehold.co/400x225.png',
-    author: 'Velaa Experts',
-    date: 'June 10, 2024',
-  },
+  { id: '1', src: '/table top.webp', alt: 'Modern kitchen with a wet grinder', aiHint: 'modern kitchen' },
+  { id: '2', src: '/mini washing machine.webp', alt: 'Utility room with a washing machine', aiHint: 'laundry room' },
+  { id: '3', src: '/domestic table top.webp', alt: 'Happy family using Velaa products', aiHint: 'happy family kitchen' },
+  { id: '4', src: '/2-litres-table-top-wet-grinder.webp', alt: 'Close-up of a wet grinder in action', aiHint: 'grinding batter' },
+  { id: '5', src: '/portable 1.webp', alt: 'Velaa washing machine next to a window', aiHint: 'washing machine natural light' },
+  { id: '6', src: '/portable 2.webp', alt: 'Dosa batter being poured from a wet grinder', aiHint: 'dosa batter' },
+  { id: '7', src: '/wet 1.webp', alt: 'Person loading clothes into a washing machine', aiHint: 'loading laundry' },
+  { id: '8', src: '/wet 3.webp', alt: 'Velaa Grinds product display in a store', aiHint: 'product display store' },
 ];

@@ -5,7 +5,6 @@ import { FeaturedProductsSection } from '@/components/sections/featured-products
 import { TestimonialsSection } from '@/components/sections/testimonials-section';
 import { AboutSection } from '@/components/sections/about-section';
 import { GallerySection } from '@/components/sections/gallery-section';
-import { BlogSection } from '@/components/sections/blog-section';
 import { Chatbot } from '@/components/chatbot';
 
 export default function Home() {
@@ -18,7 +17,6 @@ export default function Home() {
         <AboutSection />
         <TestimonialsSection />
         <GallerySection />
-        <BlogSection />
       </main>
       <Footer />
       <Chatbot />

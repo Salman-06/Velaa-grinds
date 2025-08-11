@@ -22,12 +22,3 @@ export interface GalleryImage {
   alt: string;
   aiHint: string;
 }
-
-export interface BlogPost {
-  slug: string;
-  title: string;
-  excerpt: string;
-  imageUrl: string;
-  author: string;
-  date: string;
-}

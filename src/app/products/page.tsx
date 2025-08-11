@@ -24,7 +24,7 @@ export default function ProductsPage() {
             <Tabs defaultValue="all" className="w-full">
                 <TabsList className="grid w-full grid-cols-3 max-w-md mx-auto mb-12">
                 <TabsTrigger value="all">All Products</TabsTrigger>
-                <TabsTrigger value="washing-machines">Washing Machines</TabsTrigger>
+                <TabsTrigger value="washing-machines">Portable Washing Machines</TabsTrigger>
                 <TabsTrigger value="wet-grinders">Wet Grinders</TabsTrigger>
                 </TabsList>
                 <TabsContent value="all">
