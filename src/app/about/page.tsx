@@ -31,7 +31,7 @@ export default function AboutPage() {
                             </div>
                             <div>
                                 <Image
-                                    src="https://placehold.co/600x400.png"
+                                    src="https://images.unsplash.com/photo-1469289759076-d1484757abc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNHx8aW5kdXN0cnl8ZW58MHx8fHwxNzU0OTAzMjU5fDA&ixlib=rb-4.1.0&q=80&w=1080"
                                     alt="Velaa Grinds factory timeline"
                                     width={600}
                                     height={400}
