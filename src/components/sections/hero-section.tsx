@@ -24,7 +24,7 @@ export function HeroSection() {
         </div>
         <div className="relative h-64 md:h-96">
           <Image
-            src="https://placehold.co/600x400.png"
+            src="https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3YXNoaW5nJTIwbWFjaGluZXN8ZW58MHx8fHwxNzU0ODk4NzgxfDA&ixlib=rb-4.1.0&q=80&w=1080"
             alt="Velaa Grinds Products"
             fill
             className="object-contain rounded-lg"
